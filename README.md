@@ -25,6 +25,11 @@ gpg --import neonfall.asc        # key FE45D21744EE21844842575EBF05CDFABDAFFABD
 gpg --verify neonfallos-1.0-x86_64.iso.sig
 ```
 
+## License
+
+NeonfallOS's own components are licensed under the [GNU General Public License v3.0 or later](LICENSE).
+Arch Linux, KDE Plasma and other bundled software keep their own licenses.
+
 ## Bugs and ideas
 
 Open an [issue](https://github.com/benedsk-byte/neonfallos/issues).
